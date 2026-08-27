@@ -39,7 +39,7 @@ coarsened versions read them once into fast memory and reuse.
 
 ## Results (Apple M2, N=1 C=512 in=256×256 k=3×3)
 
-Median of 100 iters, GPU-side time (`GPUEndTime − GPUStartTime`):
+Median of 200 timed iters after 20 warmup iters, GPU-side time (`GPUEndTime − GPUStartTime`):
 
 | kernel | ms/iter | GFLOP/s | speedup vs naive |
 |--------|---------|---------|------------------|
